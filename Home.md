@@ -10,5 +10,5 @@
   </a>
 </p>
 
-<p align="center">Welcome to the documentation! If you're wondering where to get started, see the <a href="../Installation">Pyrodactyl install guide</a>.</p>
+<p align="center">Welcome to the documentation! If you're wondering where to get started, see the <a href="Installation">Pyrodactyl install guide</a>.</p>
 
