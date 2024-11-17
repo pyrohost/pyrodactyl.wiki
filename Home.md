@@ -11,6 +11,5 @@
   </a>
 </p>
 
-<h1 align="center">Pyrodactyl Docs</h1>
+<p align="center">Welcome to the documentation! See the pages on the right or below to get started.</p>
 
-Welcome to the documentation! See the pages on the right or below.
