@@ -24,7 +24,7 @@ If you have Pterodactyl running without Docker, follow the [manual Pterodactyl u
 > Always make sure you take a backup of your Pterodactyl database and other relevant data.
 
 > [!NOTE]
-> You'll need NPM installed to do this.
+> You'll need the latest NodeJS LTS installed to do this.
 
 ```bash
 git clone https://github.com/pyrohost/pyrodactyl.git /var/www/pterodactyl --depth=2
