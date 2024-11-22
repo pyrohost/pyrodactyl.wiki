@@ -5,6 +5,8 @@
 - Docker Engine
 - Git
 
+## What is this?
+
 This guide describes local development setup using Nix instead of Vagrant. This approach offers several advantages:
 
 - Faster boot times without VM overhead
