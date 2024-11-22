@@ -1,5 +1,3 @@
-# 🔥 Pyrodactyl Docker Installation Guide
-
 This comprehensive guide walks you through setting up Pyrodactyl using Docker, from scratch to a fully functional system.
 
 > [!IMPORTANT]
