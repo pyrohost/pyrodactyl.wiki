@@ -1,1 +1,0 @@
-Installation for Windows and Linux systems
