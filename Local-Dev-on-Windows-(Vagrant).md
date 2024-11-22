@@ -1,6 +1,5 @@
 ## Prerequisites
 
-Ensure you have the following installed:
 - NodeJS (latest LTS version)
 - [Vagrant](https://www.vagrantup.com/)
 - Git
