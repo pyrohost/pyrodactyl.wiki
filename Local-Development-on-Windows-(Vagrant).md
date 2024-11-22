@@ -1,5 +1,3 @@
-# 🪟📦 Local Development on Windows (Vagrant)
-
 ## Prerequisites
 
 Ensure you have the following installed:
