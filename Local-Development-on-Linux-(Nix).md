@@ -1,9 +1,8 @@
-# 🐧❄️ Local Development on Linux
-
 ## Prerequisites
 
 - Nix Package Manager
 - Docker Engine
+- Git
 
 This guide describes local development setup using Nix instead of Vagrant. This approach offers several advantages:
 
