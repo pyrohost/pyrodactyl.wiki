@@ -45,7 +45,7 @@ Follow these steps to set up your development environment:
     - Configures databases and applications
     - Takes approximately 15 minutes
 5. Access Pyrodactyl at `localhost:3000` and login with the console-provided credentials
-    - **⚠️ Important:** Use `localhost`, not `127.0.0.1`, to avoid CORS issues
+    > **⚠️ Important:** Use `localhost`, not `127.0.0.1`, to avoid CORS issues
 
 ### Troubleshooting
 
