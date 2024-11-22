@@ -27,7 +27,7 @@ This guide describes local development setup using Nix instead of Vagrant. This 
     - Takes approximately 15 minutes
 7. Once you see "Pyrodactyl is now up and running at localhost:8000", access the application
 8. Login using the credentials shown in your console
-    > ⚠️ **Important**: Always use `localhost:8000`, not `127.0.0.1` to avoid CORS issues!
+    > ⚠️ **Important**: Always use `localhost:8000`, not `127.0.0.1`, to avoid CORS issues!
 9. Visit http://localhost:8000/admin to create your first server
 
 ## Known Issues
