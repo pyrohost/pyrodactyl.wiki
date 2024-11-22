@@ -22,6 +22,9 @@ You can swap back whenever you'd like.
 
 If you have Pterodactyl running without Docker, follow the [manual Pterodactyl updating guide](https://pterodactyl.io/panel/1.0/updating.html). However, on the **Download the Update** step, use these commands instead:
 
+> [!WARNING]
+> Always make sure you take a backup of your Pterodactyl database and other relevant data.
+
 > [!NOTE]
 > You'll need NPM installed to do this.
 
