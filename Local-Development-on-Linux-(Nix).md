@@ -1,6 +1,7 @@
 ## Prerequisites
 
 - Nix Package Manager
+- NodeJS (latest LTS version)
 - Docker Engine
 - Git
 
