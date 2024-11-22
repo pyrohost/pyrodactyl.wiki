@@ -118,9 +118,9 @@ Configure in **Admin Panel** → **Settings**
 
 ### 🛡️ DDoS protection
 
-If you're planning to have your server publicly accessible on the internet, your server could be vulnerable to [DDoS attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack). Although not covered here due to its complexity, consider using:
+If you're planning to have your server publicly accessible, your server could be vulnerable to [DDoS attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack). Although not covered here due to its complexity, consider using:
 - [Cloudflare Tunnels](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/)
-- [TCPShield](https://tcpshield.com/).
+- [TCPShield](https://tcpshield.com/)
 
 The goal is to not have your server's IP address on any of your known domains.
 
