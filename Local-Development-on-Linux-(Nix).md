@@ -1,4 +1,4 @@
-# 🐧 Local Development on Linux
+# 🐧❄️ Local Development on Linux
 
 ## Prerequisites
 
