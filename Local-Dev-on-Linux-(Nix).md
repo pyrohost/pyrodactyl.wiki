@@ -23,7 +23,8 @@ This guide describes local development setup using Nix instead of Vagrant. This 
     - This caches build results and uploads sourcemaps to Sentry
     - Subsequent builds are much faster if code hasn't changed
 5. Create environment file: `cp .env.nix .env`
-6. Initialize development environment: `nix develop`
+6. Initialize development environment: `nix run`
+    - Completely Automated
     - Sets up Wings and required services
     - Configures databases and application
     - Takes approximately 15 minutes
