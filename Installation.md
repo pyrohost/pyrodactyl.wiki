@@ -84,7 +84,7 @@ chmod -R 755 storage/* bootstrap/cache/
    - **Configuration tab**: Copy the contents to `/etc/pterodactyl/config.yml` on your backend server
    - **Allocation tab**: Add some allocations to use for your servers. The IP should be `0.0.0.0`. If you want to show a different IP in the UI (e.g. a subdomain), add an alias. You can input a range of ports like `25565-26000`
 
-## 🪽 Installing Pterodactyl Wings (backend)
+## 🦖 Wings Installation
 
 In addition to the Pyrodactyl panel, you'll need [Pterodactyl Wings](https://github.com/pterodactyl/wings) as a backend for your servers, which we will also use Docker for. You can have multiple Wings instances on different servers, but for now, we're setting up just one.
 
