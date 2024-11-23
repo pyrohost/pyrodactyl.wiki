@@ -74,7 +74,7 @@ chmod -R 755 storage/* bootstrap/cache/
 
 1. Navigate to **Locations**, make a new location. It can have any name
 
-1. Navigate to **Notes**, create a new node
+1. Navigate to **Nodes**, create a new node
 
    - FQDN is the domain or IP address (if you're not using HTTPS) of the server you're going to use as a backend
 
