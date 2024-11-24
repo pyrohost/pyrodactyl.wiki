@@ -5,6 +5,9 @@ This comprehensive guide walks you through setting up Pyrodactyl using Docker, f
 
 ## 🎯 Quick Install for Existing Pterodactyl Users
 
+> [!WARNING]
+> Always make sure you take a backup of your Pterodactyl database and other relevant data.
+
 ### Docker
 
 If you already have Pterodactyl running in Docker, simply update your panel image in your docker-compose.yml file:
@@ -18,13 +21,10 @@ You can swap back whenever you'd like.
 
 ### Non-Docker
 
-If you have Pterodactyl running without Docker, follow the [manual Pterodactyl updating guide](https://pterodactyl.io/panel/1.0/updating.html). However, on the **Download the Update** step, use these commands instead:
-
-> [!WARNING]
-> Always make sure you take a backup of your Pterodactyl database and other relevant data.
-
 > [!NOTE]
-> You'll need the latest NodeJS LTS installed to do this.
+> The latest NodeJS LTS is required to be installed to migrate.
+
+If you have Pterodactyl running without Docker, follow the [manual Pterodactyl updating guide](https://pterodactyl.io/panel/1.0/updating.html). However, on the **Download the Update** step, use these commands instead:
 
 ```bash
 git clone https://github.com/pyrohost/pyrodactyl.git /var/www/pterodactyl --depth=2
