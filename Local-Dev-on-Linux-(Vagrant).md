@@ -36,6 +36,7 @@ Follow these steps to set up your development environment:
 3. Build the project: `npm run ship`
     - This caches build results and uploads sourcemaps to Sentry
     - Subsequent builds without code changes are nearly instant
+1. If Using libvirt `vagrant plugin install vagrant-libvirt`
 
 > [!IMPORTANT]
 > Files must be in `/var/www/pterodactyl` for `vagrant up` to work, unless specified otherwise in `Vagrantfile`
