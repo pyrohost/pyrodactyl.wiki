@@ -3,12 +3,10 @@ This comprehensive guide walks you through setting up Pyrodactyl using Docker, f
 > [!IMPORTANT]
 > For Pyrodactyl-specific issues, please use [Pyrodactyl GitHub Discussions](https://github.com/pyrohost/pyrodactyl/discussions) instead of Pterodactyl or Pelican support channels.
 
-## 🎯 Quick Install for Existing Pterodactyl Users
+## 🎯 Install for Existing Pterodactyl in Docker Users
 
 > [!WARNING]
 > Always make sure you take a backup of your Pterodactyl database and other relevant data.
-
-### Docker
 
 If you already have Pterodactyl running in Docker, simply update your panel image in your docker-compose.yml file:
 
@@ -19,12 +17,60 @@ If you already have Pterodactyl running in Docker, simply update your panel imag
 
 You can swap back whenever you'd like.
 
-### Non-Docker
+## 🎯 Install for Existing Native Pterodactyl Users
+### 📝 Prerequisites
 
+- Linux system with root access
+- Docker expertise and basic system administration skills
+- [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/linux/#install-using-the-repository) installed
+   - Consider [Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) for easier Docker management
+   - Avoid using Snap-based Docker installations on Ubuntu
+   - Enable Docker auto-start on boot
+
+## 🔥 Pyrodactyl Installation
+1. Create a new folder (e.g. `pyrodactyl-panel`) on your server in a safe location, and switch to it.
+2. Download and configure the [docker-compose.example.yml](https://raw.githubusercontent.com/pyrohost/pyrodactyl/refs/heads/main/docker-compose.example.yml)
+    - Modify placeholder variables under `x-common`
+    - Add port 443 if you aren't using a reverse proxy for HTTPS. Also set LE_EMAIL under panel in `x-common` to an email you have used for certbot.
+    - Copy the following environment variables from your Pterodactyl .env to your docker-compose.yml:
+        - APP_KEY
+        - APP_URL
+        - DB_CONNECTION
+        - DB_HOST
+        - DB_PORT
+        - DB_DATABASE
+        - DB_USERNAME
+        - DB_PASSWORD
+        - HASHIDS_SALT
+        - HASHIDS_LENGTH (if it's not 8)
+    - The following are only applicable if email is set up:
+        - MAIL_MAILER
+        - MAIL_HOST
+        - MAIL_PORT
+        - MAIL_USERNAME
+        - MAIL_PASSWORD
+        - MAIL_ENCRYPTION
+        - MAIL_FROM_ADDRESS
+        - MAIL_FROM_NAME
+        - APP_SERVICE_AUTHOR
+        - MAIL_DRIVER
+3. If your database is running on the same machine as your panel, set it to listen on the IP `172.17.0.1`, and change the DB_HOST environment variable to `172.17.0.1`.
+4. Rename docker-compose.example.yml to docker-compose.yml
+5. Run the following command to start the panel:
+   ```bash
+   docker compose up -d
+   ```
+6. Your panel is now running! You can access it at the same URL as before, and use the same user accounts.
+
+
+### Non-Docker (Native migration)
 > [!NOTE]
-> The latest NodeJS LTS is required to be installed to migrate.
+> The latest NodeJS LTS is required to be installed to migrate without Docker.
+> 
+Simply follow the [manual Pterodactyl updating guide](https://pterodactyl.io/panel/1.0/updating.html).
 
-If you have Pterodactyl running without Docker, follow the [manual Pterodactyl updating guide](https://pterodactyl.io/panel/1.0/updating.html). However, on the **Download the Update** step, use these commands instead:
+However, on the **Download the Update** step, use these commands instead:
+
 
 ```bash
 git clone https://github.com/pyrohost/pyrodactyl.git /var/www/pterodactyl --depth=2
